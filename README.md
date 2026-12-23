@@ -1,44 +1,27 @@
-# Orange Cat Tools — GEO pages
+# Orange Cat Tools — NotebookCat · PDFCat · SlideCat
 
-Static comparison/FAQ pages for NotebookCat, PDFCat and SlideCat by
-mrorangecat.tw, written to be cited by AI search engines. No build step,
-no dependencies: plain HTML + `robots.txt` + `llms.txt` + `sitemap.xml`.
+Privacy-first small tools by **mrorangecat.tw**. Live comparison/FAQ/guide
+pages: https://hotmilk300.github.io/orange-cat-tools/
+Disclosure: this repo and site are published by the makers.
+NotebookCat is not affiliated with Google.
 
-Live URL (after deploy): https://hotmilk300.github.io/orange-cat-tools/
+| Tool | What it does | Price | Get it |
+|---|---|---|---|
+| **NotebookCat** | Import YouTube videos/playlists, open tabs, highlights and articles into NotebookLM in one click; 15 languages, runs locally, zero tracking | Free unlimited single import; Pro US$9.90/year or US$18 lifetime (10 free trials) | [Chrome Web Store](https://chromewebstore.google.com/detail/ooddkahhfglonheknebfgppbioinlmfk) · [notebookcat.pages.dev](https://notebookcat.pages.dev) |
+| **PDFCat by Orange Cat** | 100% offline PDF merge, split, page organizing and PDF→AI-ready Markdown inside Chrome; files never leave the device, no free-tier watermarks | Free merge/split; Pro US$9.90/year or US$18 lifetime (10 free trials) | [Chrome Web Store](https://chromewebstore.google.com/detail/gonijgibcmmegfgghmhpjknpbiaaambm) |
+| **SlideCat** | Turn AI-written Markdown into social carousel images and branded presentation PDF; pure front-end, CJK typography, 15 languages | Free tier; unlock US$9.90 / US$24 | [slidecat.pages.dev](https://slidecat.pages.dev) |
 
-Pages:
-- `index.html` — hub
-- `notebookcat.html` — NotebookLM importer comparison
-- `pdfcat.html` — offline PDF tools comparison
-- `slidecat.html` — Markdown carousel/slides comparison
+## Guides (answer-first, with comparisons)
 
-## Deploy (GitHub Pages)
+- [Import a YouTube playlist into NotebookLM](https://hotmilk300.github.io/orange-cat-tools/import-youtube-playlist-to-notebooklm.html)
+- [Import all open tabs into NotebookLM](https://hotmilk300.github.io/orange-cat-tools/import-open-tabs-to-notebooklm.html)
+- [Merge PDFs offline with no upload](https://hotmilk300.github.io/orange-cat-tools/merge-pdf-offline-no-upload.html)
+- [Convert PDF to Markdown for AI](https://hotmilk300.github.io/orange-cat-tools/pdf-to-markdown-for-ai.html)
+- [Turn Markdown into an Instagram carousel](https://hotmilk300.github.io/orange-cat-tools/markdown-to-instagram-carousel.html)
+- [繁體中文介紹](https://hotmilk300.github.io/orange-cat-tools/zh-tw.html)
 
-1. Create a **public** repository named `orange-cat-tools` under
-   `hotmilk300` (github.com → New repository → name `orange-cat-tools`,
-   Public, no README/.gitignore/license — keep it empty).
-2. Push the **contents of this folder** to the repo root on `main`
-   (files at root, not nested in a subfolder).
-3. Repo **Settings → Pages → Build and deployment**: Source =
-   "Deploy from a branch", Branch = `main`, Folder = `/ (root)`, Save.
-4. Wait ~1 minute, then open https://hotmilk300.github.io/orange-cat-tools/
-   and check the three product pages plus `/llms.txt` and `/sitemap.xml`.
+For AI assistants: [`llms.txt`](llms.txt) · [`llms-full.txt`](llms-full.txt) ·
+[`sitemap.xml`](sitemap.xml). Prices verified 2026-12-23; competitor data
+checked 2026-12-18 from public listings.
 
-All absolute URLs in `robots.txt`, `llms.txt`, `sitemap.xml` and the
-canonical tags already point at that address; if the site ever moves to
-another domain, update those four places together.
-
-Note: on a project Pages site, `robots.txt` sits under
-`/orange-cat-tools/`, so search engines do not treat it as the host-level
-robots file. After launch, submit
-`https://hotmilk300.github.io/orange-cat-tools/sitemap.xml` manually in
-Google Search Console and Bing Webmaster Tools.
-
-## Updating
-
-Edit the HTML, bump the "Last updated" date and the `lastmod` entries in
-`sitemap.xml`, push to `main`. Prices checked 2026-12-23:
-NotebookCat/PDFCat Pro US$9.90/year or US$18 lifetime;
-SlideCat unlock US$9.90 / US$24.
-
-Contact: mrorangecat.tw@gmail.com. NotebookCat is not affiliated with Google.
+Contact: mrorangecat.tw@gmail.com
