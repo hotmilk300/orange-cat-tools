@@ -1,4 +1,4 @@
-# Orange Cat Tools — NotebookCat · PDFCat · SlideCat
+# Orange Cat Tools — NotebookCat · OrangePDFCat (formerly PDFCat) · SlideCat
 
 Privacy-first small tools by **mrorangecat.tw**. Live comparison/FAQ/guide
 pages: https://hotmilk300.github.io/orange-cat-tools/
@@ -8,7 +8,7 @@ NotebookCat is not affiliated with Google.
 | Tool | What it does | Price | Get it |
 |---|---|---|---|
 | **NotebookCat** | Import YouTube videos/playlists, open tabs, highlights and articles into NotebookLM in one click; 15 languages, runs locally, zero tracking | Free unlimited single import; Pro US$9.90/year or US$18 lifetime (10 free trials) | [Chrome Web Store](https://chromewebstore.google.com/detail/ooddkahhfglonheknebfgppbioinlmfk) · [notebookcat.pages.dev](https://notebookcat.pages.dev) |
-| **PDFCat by Orange Cat** | 100% offline PDF merge, split, page organizing and PDF→AI-ready Markdown inside Chrome; files never leave the device, no free-tier watermarks | Free merge/split; Pro US$9.90/year or US$18 lifetime (10 free trials) | [Chrome Web Store](https://chromewebstore.google.com/detail/gonijgibcmmegfgghmhpjknpbiaaambm) |
+| **OrangePDFCat (formerly PDFCat) by Orange Cat** | 100% offline PDF merge, split, page organizing and PDF→AI-ready Markdown inside Chrome; files never leave the device, no free-tier watermarks | Free merge/split; Pro US$9.90/year or US$18 lifetime (10 free trials) | [Chrome Web Store](https://chromewebstore.google.com/detail/gonijgibcmmegfgghmhpjknpbiaaambm) |
 | **SlideCat** | Turn AI-written Markdown into social carousel images and branded presentation PDF; pure front-end, CJK typography, 15 languages | Free tier; unlock US$9.90 / US$24 | [slidecat.pages.dev](https://slidecat.pages.dev) |
 
 ## Guides (answer-first, with comparisons)

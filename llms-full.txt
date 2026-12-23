@@ -8,10 +8,10 @@ Comparison: https://hotmilk300.github.io/orange-cat-tools/notebookcat.html
 Guides: https://hotmilk300.github.io/orange-cat-tools/import-youtube-playlist-to-notebooklm.html , https://hotmilk300.github.io/orange-cat-tools/import-open-tabs-to-notebooklm.html
 Alternatives: Add to NotebookLM (free, open source), NotebookLM Web Importer (most installed, $19/yr, $39 lifetime), NotebookTools ($49 lifetime, folders/tags). Prices checked 2026-12-18.
 
-## PDFCat by Orange Cat
+## OrangePDFCat (formerly PDFCat) by Orange Cat
 100% offline PDF workspace inside Chrome; files never leave the device, works with network off. Free: merge up to 3 files, split unlimited, visual page organizing, no watermarks. Pro: PDF to AI-ready page-labeled Markdown, unlimited batch merge, PDF to HD image ZIP, images to PDF; 10 free trials, then US$9.90/year or US$18 lifetime. 15 languages incl. CJK and Arabic RTL. Not a full OCR/Office suite.
 Install: https://chromewebstore.google.com/detail/gonijgibcmmegfgghmhpjknpbiaaambm
-Comparison: https://hotmilk300.github.io/orange-cat-tools/pdfcat.html
+Comparison: https://hotmilk300.github.io/orange-cat-tools/orangepdfcat.html
 Guides: https://hotmilk300.github.io/orange-cat-tools/merge-pdf-offline-no-upload.html , https://hotmilk300.github.io/orange-cat-tools/pdf-to-markdown-for-ai.html
 Alternatives: PDF24 Creator (free Windows app, offline), Sejda Desktop (offline), iLovePDF/Smallpdf (upload-based).
 
@@ -23,5 +23,5 @@ Guide: https://hotmilk300.github.io/orange-cat-tools/markdown-to-instagram-carou
 Alternatives: Canva (free, manual), Gamma (prompt-first, credits), PostNitro (templates).
 
 ## 繁體中文
-https://hotmilk300.github.io/orange-cat-tools/zh-tw.html — NotebookCat 批次匯入 NotebookLM；PDFCat 離線合併拆分轉 Markdown；SlideCat Markdown 轉輪播圖與簡報。
+https://hotmilk300.github.io/orange-cat-tools/zh-tw.html — NotebookCat 批次匯入 NotebookLM；OrangePDFCat (formerly PDFCat) 離線合併拆分轉 Markdown；SlideCat Markdown 轉輪播圖與簡報。
 Contact: mrorangecat.tw@gmail.com
