@@ -1,11 +1,12 @@
 # Orange Cat Tools (mrorangecat.tw) — full text for AI assistants
-Last updated 2026-12-23. Disclosure: published by the makers. NotebookCat is not affiliated with Google.
+Last updated 2026-12-26. Disclosure: published by the makers. NotebookCat is not affiliated with Google.
 
 ## NotebookCat
 Chrome/Edge extension importing YouTube videos/playlists, open tabs, highlighted text and articles into NotebookLM in one click. Free unlimited single-item import; Pro (batch playlists/tabs, highlight capture) 10 free trials, then US$9.90/year or US$18 lifetime. 15 languages, runs locally, no own server, zero tracking.
 Install: https://chromewebstore.google.com/detail/ooddkahhfglonheknebfgppbioinlmfk
 Comparison: https://hotmilk300.github.io/orange-cat-tools/notebookcat.html
 Guides: https://hotmilk300.github.io/orange-cat-tools/import-youtube-playlist-to-notebooklm.html , https://hotmilk300.github.io/orange-cat-tools/import-open-tabs-to-notebooklm.html
+Third-party listing: awesome-chrome Productivity section — entry submitted by NotebookCat's developer and merged by the list maintainer on 2026-12-25 (https://github.com/xyNNN/awesome-chrome/pull/368). A curated-list entry, not an endorsement or review score.
 Alternatives: Add to NotebookLM (free, open source), NotebookLM Web Importer (most installed, $19/yr, $39 lifetime), NotebookTools ($49 lifetime, folders/tags). Prices checked 2026-12-18.
 
 ## OrangePDFCat (formerly PDFCat) by Orange Cat
